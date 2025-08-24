@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electrician Service – Get It Done Right</title>
+  <link rel="stylesheet" href="g.css" />
+
+</head>
+<body>
+  <!-- Simple HTML only. No CSS, no colors. Uses default browser styles. -->
+
+  <section>
+    <p><strong>We're Open & Here For You! Important Coronavirus Information –</strong> <a href="#">Learn More</a></p>
+  </section>
+
+  <header>
+    <div>
+      <h1> Welcome To Sonu Spark Systems</h1>
+      <p>Complete Electrical Solutions You Can Trust</p>
+    </div>
+
+    <div>
+      <p><strong>Find a Location Near You</strong></p>
+      <p>Call Us Only 9AM to 7PM: <a href="tel:9955117680">(800) 56809</a></p>
+      <p><a href="#contact">Request Service</a></p>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#safety">Electrical Safety</a></li>
+        <li><a href="#tips">Expert Tips</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#franchise">Own a Franchise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Get It Done Right. Get It Done Safely.</h2>
+      <p>Get in touch with Sonu Spark Systems</p>
+      <p><a href="#contact">Schedule Service</a></p>
+    </section>
+
+    <section id="services">
+      <h3>Services</h3>
+      <ul>
+        <li>Electrical Repair</li>
+        <li>Ceiling Fan Installation</li>
+        <li>Lighting Upgrades</li>
+        <li>Panel & Breaker Services</li>
+        <li>Whole‑Home Surge Protection</li>
+      </ul>
+    </section>
+
+   <section id="safety">
+  <h3>Electrical Safety</h3>
+  <p>Our electricians follow best practices and national standards to keep your home and job sites safe.</p>
+
+  <h4>On-Site Safety Training</h4>
+  <p>We regularly conduct training sessions to ensure our team stays up-to-date with safety protocols and emergency procedures.</p>
+
+  <!-- Safety Training Images -->
+  <div class="image-row">
+  <img src="image/p1.jpg" alt="Safety Training Session 1" />
+  <img src="image/p2.jpg" alt="Safety Training Session 2" />
+  <img src="image/p4.jpg" alt="Safety Training Session 3" />
+  <img src="image/p3.jpg" alt="Fire Extinguisher Demo" />
+  <img src="image/p5.jpg" alt="Team Briefing Safety Session" />
+</div>
+
+</section>
+
+
+    <section id="tips">
+  <h3>Expert Tips</h3>
+  <p>From reducing energy bills to identifying electrical hazards, explore practical advice from the experts at Sonu Spark Systems.</p>
+  <p>Stay informed with DIY safety checks, smart device setup guides, and seasonal maintenance tips.</p>
+</section>
+
+
+<section id="reviews">
+  <h3>Reviews</h3>
+  <p>Our customers love our reliable service, fast response times, and clean, safe work. See why Sonu Spark Systems is a trusted name in electrical solutions.</p>
+</section>
+
+
+    <section id="about">
+  <h3>About Us</h3>
+  <p>Sonu Spark Systems is a proudly local business offering complete residential and commercial electrical solutions. Built on trust, powered by expertise, and driven by customer satisfaction.</p>
+  <p>We combine hands-on experience with cutting-edge tools to keep your home or workplace safe and powered up.</p>
+</section>
+
+
+<section id="careers">
+  <h3>Careers</h3>
+  <p>Looking to build a bright future? Join the Sonu Spark Systems team where professionalism, safety, and continuous training are core to everything we do.</p>
+  <p>We offer competitive benefits, career growth opportunities, and a supportive team culture.</p>
+</section>
+
+
+    <section id="franchise">
+  <h3>Own a Franchise</h3>
+  <p>Dream of running your own business? Partner with Sonu Spark Systems and bring dependable electrical services to your community.</p>
+  <p>We provide full support, proven systems, and a powerful brand to help you succeed.</p>
+</section>
+
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <form id="contactForm">
+  <label for="name">Name</label><br>
+  <input id="name" name="name" type="text" required><br><br>
+
+  <label for="phone">Phone</label><br>
+  <input id="phone" name="phone" type="tel" required><br><br>
+
+  <label for="message">How can we help?</label><br>
+  <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+  <button type="submit">Request Service</button>
+</form>
+
+<div id="responseMessage" style="margin-top: 20px; color: green;"></div>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const responseDiv = document.getElementById('responseMessage');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault(); // page reload na ho
+
+    const formData = new FormData(form);
+    const data = new URLSearchParams(formData);
+
+    fetch('https://script.google.com/macros/s/your-web-app-id/exec', {
+      method: 'POST',
+      body: data
+    })
+    .then(response => response.text())
+    .then(text => {
+      responseDiv.textContent = "Thank you for your request!";
+      form.reset(); // form clear kar do
+    })
+    .catch(error => {
+      responseDiv.style.color = 'red';
+      responseDiv.textContent = "Oops! Something went wrong.";
+    });
+  });
+</script>
+
+
+    </section>
